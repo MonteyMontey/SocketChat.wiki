@@ -25,7 +25,7 @@ Client uploading his message to the server:
 Server distributing message from client to all other clients:
 ```json
 {
-   "type":"distributeMessage",
+   "type":"chatUpdate",
    "sender":"username",
    "message":"Wat up?"
 }
